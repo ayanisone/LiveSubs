@@ -1,0 +1,9 @@
+.build/
+build/
+build.log
+.DS_Store
+_capture/
+_to_delete/
+*.xcodeproj/
+.swiftpm/
+_video/
